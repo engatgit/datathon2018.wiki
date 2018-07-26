@@ -1,17 +1,17 @@
-ll servers configured with datathonadmin admin account
+All servers configured with datathonadmin admin account
 
-Servers and connections
+**Servers and connections**
 Rstudio
 http://datathoncrew.australiasoutheast.cloudapp.azure.com/rstudio/
 hosted on Unix server
 ssh datathonadmin@datathoncrew.australiasoutheast.cloudapp.azure.com
 
-Sql server
+**Sql server**
 datathonsqlserver.database.windows.net
 
 Driver={ODBC Driver 13 for SQL Server};Server=tcp:datathonsqlserver.database.windows.net,1433;Database=DataThondata;Uid=datathonadmin@datathonsqlserver;Encrypt=yes;TrustServerCertificate=no;Connection Timeout=30;
 
-Windows server with SSMS
+**Windows server with SSMS**
 remote desktop  datathonwinserver.australiasoutheast.cloudapp.azure.com
 
 
