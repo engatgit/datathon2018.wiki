@@ -20,6 +20,12 @@ remote desktop  datathonwinserver.australiasoutheast.cloudapp.azure.com
 
 
 
+
+
+
+
+
+
 python import_gtfs_to_sql.py path/to/gtfs/data/directory nocopy
 python import_gtfs_to_sql.py /mnt/datacrewfileshare/3 nocopy
 
